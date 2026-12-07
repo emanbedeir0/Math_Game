@@ -31,9 +31,13 @@ A console-based arithmetic quiz game written in C++. The program generates rando
 2. Open the .sln solution file in Visual Studio.
 3. Build and run the project (Ctrl + F5).
 
-   ## Project Structure
-   Math Game/
-├── Math Game.sln
+  ## Project Structure
+
+```text
+Math_Game/
+├── Math Game.slnx
 ├── Math Game/
 │   └── Math Game.cpp
-└── .gitignore
+├── .gitignore
+└── README.md
+```
